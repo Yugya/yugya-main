@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import LottieAnimation from "@/components/LottieAnimation";
 
 export const metadata: Metadata = {
   title: "Page not found — Yugya",
@@ -36,6 +37,9 @@ export default function NotFound() {
             </div>
 
             <div className="page-aside">
+              <div className="page-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/bbbd72ce-1171-11ee-842c-0bbbb82dc9a1/kpQSqLt2NF.lottie" />
+              </div>
               <h2>Site sections</h2>
               <ul>
                 <li><span className="num">01</span><Link href="/">Home</Link></li>

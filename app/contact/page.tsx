@@ -1,5 +1,6 @@
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
+import LottieAnimation from "@/components/LottieAnimation";
 import { pageMetadata } from "@/lib/metadata";
 import { faqPageNode, type FaqItem } from "@/lib/schema";
 
@@ -108,6 +109,9 @@ export default function ContactPage() {
             </div>
 
             <div className="page-aside">
+              <div className="page-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/4fb8aff2-1177-11ee-b8ff-434c121be977/QelDtDRVr2.lottie" />
+              </div>
               <h2>Direct details</h2>
               <ul>
                 <li><span className="num">01</span><a href="mailto:hello@yugya.com">hello@yugya.com</a></li>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import FounderCards from "@/components/FounderCards";
 import JsonLd from "@/components/JsonLd";
+import LottieAnimation from "@/components/LottieAnimation";
 import { pageMetadata } from "@/lib/metadata";
 import { webPageNode } from "@/lib/schema";
 import { FOUNDER_NAMES } from "@/lib/site";
@@ -236,8 +237,12 @@ export default function AboutPage() {
                 with questions and a written quote.
               </p>
               <div className="hero-actions">
-                <Link className="btn btn-primary" href="/contact/">
-                  Discuss your requirements <span className="arrow" aria-hidden="true">↗</span>
+                <Link className="btn btn-primary btn-with-lottie" href="/contact/">
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">Discuss your requirements</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">↗</span>
                 </Link>
                 <Link className="btn btn-secondary" href="/work/">
                   See live websites
@@ -245,6 +250,9 @@ export default function AboutPage() {
               </div>
             </div>
             <dl className="cta-aside">
+              <div className="cta-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+              </div>
               <dt>Direct email</dt>
               <dd><a href="mailto:hello@yugya.com">hello@yugya.com</a></dd>
               <dt>Response aim</dt>

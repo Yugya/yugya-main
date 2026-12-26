@@ -2,6 +2,7 @@ import Link from "next/link";
 import DemoIndex from "@/components/DemoIndex";
 import FounderCards from "@/components/FounderCards";
 import JsonLd from "@/components/JsonLd";
+import LottieAnimation from "@/components/LottieAnimation";
 import { LiveProjectIndex } from "@/components/LiveProjects";
 import { pageMetadata } from "@/lib/metadata";
 import { webPageNode } from "@/lib/schema";
@@ -53,9 +54,15 @@ export default function HomePage() {
                 files and hosting account, and we fix bugs for 30 days after launch.
               </p>
 
+
+
               <div className="hero-actions">
-                <Link className="btn btn-primary" href="/services/">
-                  See what we build <span className="arrow" aria-hidden="true">↗</span>
+                <Link className="btn btn-primary btn-with-lottie" href="/services/">
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/67fb29fa-1168-11ee-8e2d-0f19386e6a15/pyPfuJt5ST.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">See what we build</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">→</span>
                 </Link>
                 <Link className="btn btn-secondary" href="/work/">
                   See live websites
@@ -148,13 +155,17 @@ export default function HomePage() {
                 </p>
                 <div className="hero-actions">
                   <a
-                    className="btn btn-primary"
+                    className="btn btn-primary btn-with-lottie"
                     href={YUGS_URL}
                     target="_blank"
                     rel="noreferrer noopener"
                   >
-                    Open Yugs <span className="arrow" aria-hidden="true">↗</span>
-                  </a>
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">Open Yugs</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">↗</span>
+                </a>
                   <a
                     className="btn btn-secondary"
                     href={`${YUGS_URL}register`}
@@ -205,6 +216,7 @@ export default function HomePage() {
           <div className="capability-list">
             <Link className="capability-row reveal" href="/services/#web-development">
               <span className="num">01</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>Website &amp; web app development</h3>
               <p>
                 A site customers can visit to see what you offer, read about you and get in touch.
@@ -214,6 +226,7 @@ export default function HomePage() {
             </Link>
             <Link className="capability-row reveal" href="/services/#server-infrastructure">
               <span className="num">02</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>Hosting, servers &amp; deployment</h3>
               <p>
                 We set up and look after the place your website lives. Hosting accounts stay in
@@ -223,6 +236,7 @@ export default function HomePage() {
             </Link>
             <Link className="capability-row reveal" href="/services/#domain-dns">
               <span className="num">03</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>Domain &amp; web address guidance</h3>
               <p>
                 Help choosing your web address (like <code>.com.np</code> or <code>.com</code>) and
@@ -232,6 +246,7 @@ export default function HomePage() {
             </Link>
             <Link className="capability-row reveal" href="/services/#automation">
               <span className="num">04</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>Business automation &amp; AI</h3>
               <p>
                 Small tools that take over repeated jobs, like copying data between sheets or
@@ -241,6 +256,7 @@ export default function HomePage() {
             </Link>
             <Link className="capability-row reveal" href="/services/#maintenance">
               <span className="num">05</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>Ongoing maintenance</h3>
               <p>
                 Regular checks, updates and small fixes from someone you can email directly,
@@ -250,6 +266,7 @@ export default function HomePage() {
             </Link>
             <Link className="capability-row reveal" href="/services/#ai-agents">
               <span className="num">06</span>
+              <span className="capability-thumb" aria-hidden="true"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy" decoding="async" /></span>
               <h3>AI agents &amp; workflows</h3>
               <p>
                 Custom AI assistants, document Q&amp;A, and tool-connected agents tailored for
@@ -378,6 +395,7 @@ export default function HomePage() {
           <div className="process-grid">
             <div className="process-step reveal">
               <span className="num" aria-hidden="true">01</span>
+              <div className="process-step-media" aria-hidden="true"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" decoding="async" /></div>
               <h3>Tell us what you need</h3>
               <p>
                 Send a short message. A rough idea is enough — we&apos;ll ask questions and check
@@ -386,6 +404,7 @@ export default function HomePage() {
             </div>
             <div className="process-step reveal">
               <span className="num" aria-hidden="true">02</span>
+              <div className="process-step-media" aria-hidden="true"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" decoding="async" /></div>
               <h3>Agree the plan</h3>
               <p>
                 We agree the pages or features, the content you will provide and the cost in
@@ -394,6 +413,7 @@ export default function HomePage() {
             </div>
             <div className="process-step reveal">
               <span className="num" aria-hidden="true">03</span>
+              <div className="process-step-media" aria-hidden="true"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" decoding="async" /></div>
               <h3>Build and check</h3>
               <p>
                 We build in stages and check the site on phones, tablets and computers as we go.
@@ -401,6 +421,7 @@ export default function HomePage() {
             </div>
             <div className="process-step reveal">
               <span className="num" aria-hidden="true">04</span>
+              <div className="process-step-media" aria-hidden="true"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" decoding="async" /></div>
               <h3>Launch and hand over</h3>
               <p>
                 We publish the site, hand over all files and access, and fix bugs for 30 days
@@ -503,8 +524,12 @@ export default function HomePage() {
                 description is enough. We&apos;ll reply with questions and a written quote.
               </p>
               <div className="hero-actions">
-                <Link className="btn btn-primary" href="/contact/">
-                  Send a project enquiry <span className="arrow" aria-hidden="true">↗</span>
+                <Link className="btn btn-primary btn-with-lottie" href="/contact/">
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">Send a project enquiry</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">↗</span>
                 </Link>
                 <a className="btn btn-secondary" href="mailto:hello@yugya.com">
                   Email hello@yugya.com
@@ -512,6 +537,9 @@ export default function HomePage() {
               </div>
             </div>
             <dl className="cta-aside">
+              <div className="cta-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+              </div>
               <dt>Direct email</dt>
               <dd><a href="mailto:hello@yugya.com">hello@yugya.com</a></dd>
               <dt>Response aim</dt>

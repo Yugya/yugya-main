@@ -1,6 +1,7 @@
 import Link from "next/link";
 import DemoIndex from "@/components/DemoIndex";
 import JsonLd from "@/components/JsonLd";
+import LottieAnimation from "@/components/LottieAnimation";
 import { ServiceDiagramFigure } from "@/components/ServiceVisual";
 import { pageMetadata } from "@/lib/metadata";
 import { SERVICE_NODES, webPageNode } from "@/lib/schema";
@@ -54,6 +55,9 @@ export default function ServicesPage() {
             </div>
 
             <div className="page-aside">
+              <div className="page-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/10e1681c-d31b-11ee-8804-478feeae91f4/Iao0xyKyqi.lottie" />
+              </div>
               <h2>On this page</h2>
               <ul>
                 <li><span className="num">01</span><a href="#web-development">Websites &amp; web apps</a></li>
@@ -634,8 +638,12 @@ export default function ServicesPage() {
                 and send a written quote.
               </p>
               <div className="hero-actions">
-                <Link className="btn btn-primary" href="/contact/">
-                  Start a project enquiry <span className="arrow" aria-hidden="true">↗</span>
+                <Link className="btn btn-primary btn-with-lottie" href="/contact/">
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">Start a project enquiry</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">↗</span>
                 </Link>
                 <Link className="btn btn-secondary" href="/work/">
                   See live websites

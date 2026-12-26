@@ -12,6 +12,7 @@
     "seo:check": "node scripts/seo-check.mjs"
   },
   "dependencies": {
+    "@lottiefiles/dotlottie-react": "^0.22.5",
     "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0"

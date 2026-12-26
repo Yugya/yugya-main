@@ -1,6 +1,7 @@
 import Link from "next/link";
 import DemoIndex from "@/components/DemoIndex";
 import JsonLd from "@/components/JsonLd";
+import LottieAnimation from "@/components/LottieAnimation";
 import { LiveProjectEntries } from "@/components/LiveProjects";
 import { pageMetadata } from "@/lib/metadata";
 import { webPageNode } from "@/lib/schema";
@@ -69,6 +70,9 @@ export default function WorkPage() {
             </div>
 
             <div className="page-aside">
+              <div className="page-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/10e1681c-d31b-11ee-8804-478feeae91f4/Iao0xyKyqi.lottie" />
+              </div>
               <h2>Entries</h2>
               <ul>
                 <li><span className="num">01</span><a href="#kohinoor-restaurant">Kohinoor Restaurant — live client website</a></li>
@@ -342,8 +346,12 @@ export default function WorkPage() {
                 tell you what&apos;s realistic.
               </p>
               <div className="hero-actions">
-                <Link className="btn btn-primary" href="/contact/">
-                  Discuss your project <span className="arrow" aria-hidden="true">↗</span>
+                <Link className="btn btn-primary btn-with-lottie" href="/contact/">
+                  <span className="btn-lottie-bg" aria-hidden="true">
+                    <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+                  </span>
+                  <span className="btn-lottie-label">Discuss your project</span>
+                  <span className="arrow btn-lottie-label" aria-hidden="true">↗</span>
                 </Link>
                 <Link className="btn btn-secondary" href="/services/">
                   Review service deliverables
@@ -351,6 +359,9 @@ export default function WorkPage() {
               </div>
             </div>
             <dl className="cta-aside">
+              <div className="cta-aside-lottie" aria-hidden="true">
+                <LottieAnimation src="https://assets-v2.lottiefiles.com/a/6ac0c17e-1152-11ee-a821-83824ddc0ded/xgwoCRLud8.lottie" />
+              </div>
               <dt>Direct email</dt>
               <dd><a href="mailto:hello@yugya.com">hello@yugya.com</a></dd>
               <dt>Response aim</dt>
