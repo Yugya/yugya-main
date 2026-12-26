@@ -120,7 +120,7 @@ export default function IntroSequence() {
   }, []);
 
   return (
-    <div className="intro" id="intro" ref={ref}>
+    <div className="intro" id="intro" ref={ref} suppressHydrationWarning>
       <div className="intro-scene">
         <p className="intro-row intro-row-top">
           <span className="intro-brand">Yugya Technologies</span>
